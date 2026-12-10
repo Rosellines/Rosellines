@@ -19,19 +19,24 @@
 <table align="center">
   <tr>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/python.svg" width="64" height="64" alt="Animated Python" />
+      <br />Python
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/react.svg" width="64" height="64" alt="Animated React" />
+      <br />React
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/docker.svg" width="64" height="64" alt="Animated Docker" />
+      <br />Docker
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+      <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/nginx.svg" width="64" height="64" alt="Animated Nginx" />
+      <br />Nginx
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+      <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/redux.svg" width="64" height="64" alt="Animated Redux" />
+      <br />Redux
     </td>
   </tr>
   <tr>
@@ -68,6 +73,11 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rosellines&layout=compact&theme=onedark&hide_border=true&langs_count=10&hide_progress=false" width="49%" alt="Progress Language" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rosellines&layout=donut&theme=onedark&hide_border=true&langs_count=8&custom_title=Top%20Languages" width="36%" alt="Top Language" />
 </div>
+
+<h2 align="center">📈 Contribution Activity</h2>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rosellines&theme=react-dark&hide_border=true&area=true&custom_title=Mikasa%27s%20Contribution%20Graph" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
 <h2 align="center">👾 Arcade Contributions</h2>
 <p align="center">
