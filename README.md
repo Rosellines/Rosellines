@@ -19,24 +19,19 @@
 <table align="center">
   <tr>
     <td align="center" width="120">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" width="64" height="64" alt="Python" />
-      <br />Python
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     </td>
     <td align="center" width="120">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" width="64" height="64" alt="React" />
-      <br />React
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
     </td>
     <td align="center" width="120">
-      <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="64" height="64" alt="Docker" />
-      <br />Docker
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
     </td>
     <td align="center" width="120">
-      <img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="64" height="64" alt="Nginx" />
-      <br />Nginx
+      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
     </td>
     <td align="center" width="120">
-      <img src="https://techstack-generator.vercel.app/redux-icon.svg" width="64" height="64" alt="Redux" />
-      <br />Redux
+      <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
     </td>
   </tr>
   <tr>
