@@ -109,6 +109,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/assets/animated-icons/checkpoint.png" alt="Checkpoint" />
+</p>
+
 <h2 align="center">🤝 Connect With Me</h2>
 <p align="center">
   <a href="mailto:stuckersilver@gmail.com"><img src="https://img.shields.io/badge/Email-ff5f5f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
