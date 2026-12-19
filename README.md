@@ -128,6 +128,17 @@
       <a href="https://oaiacademy.credential.net/c1221771-f23e-442b-8bd0-df47d40fba0a#acc.C1ojZvtu"><strong>OpenAI Academy Credential 3</strong><br />View verified credential</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/7876d2f5-94cb-43c0-a336-67f563c5bbed#acc.c4ITli5f"><strong>OpenAI Academy Credential 4</strong><br />View verified credential</a>
+    </td>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/388a9601-6646-4fb5-970c-a1a396bfbd12"><strong>OpenAI Academy Credential 5</strong><br />View verified credential</a>
+    </td>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/50104dd9-e792-47e8-91a2-31705be3cf22#acc.LbZvXioW"><strong>OpenAI Academy Credential 6</strong><br />View verified credential</a>
+    </td>
+  </tr>
 </table>
 
 <p align="center">
