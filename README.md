@@ -124,6 +124,9 @@
     <td align="center">
       <a href="https://oaiacademy.credential.net/689953dc-1cb0-4696-9ffc-7136921a1667#acc.HplUKJr8"><strong>OpenAI Academy Credential 2</strong><br />View verified credential</a>
     </td>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/c1221771-f23e-442b-8bd0-df47d40fba0a#acc.C1ojZvtu"><strong>OpenAI Academy Credential 3</strong><br />View verified credential</a>
+    </td>
   </tr>
 </table>
 
@@ -132,6 +135,8 @@
   <a href="https://oaiacademy.credential.net/3b0c8bee-884c-4943-9d4c-eac53d3d927e#acc.dQIHM12b">
     <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204708837" width="160" alt="OpenAI Academy certificate badge" />
   </a>
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204707110" width="160" alt="OpenAI Academy badge" />
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204707728" width="160" alt="OpenAI Academy badge" />
 </p>
 
 <p align="center">
