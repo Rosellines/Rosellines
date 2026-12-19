@@ -138,6 +138,7 @@
   <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204707110" width="160" alt="OpenAI Academy badge" />
   <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204707728" width="160" alt="OpenAI Academy badge" />
   <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204709954" width="160" alt="OpenAI Academy badge" />
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204714897" width="160" alt="OpenAI Academy badge" />
 </p>
 
 <p align="center">
