@@ -76,7 +76,7 @@
 
 <h2 align="center">📈 Contribution Activity</h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rosellines&theme=react-dark&hide_border=true&area=true&custom_title=Mikasa%27s%20Contribution%20Graph" width="100%" alt="GitHub contribution activity graph" />
+  <img src="https://raw.githubusercontent.com/Rosellines/Rosellines/main/profile-3d-contrib/profile-green.svg" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 <h2 align="center">👾 Arcade Contributions</h2>
@@ -106,6 +106,13 @@
 <p align="center">
   <a href="https://holopin.io/@rosellines">
     <img src="https://holopin.me/rosellines" alt="Holopin badges" />
+  </a>
+</p>
+
+<h2 align="center">🎓 OpenAI Certificate</h2>
+<p align="center">
+  <a href="https://oaiacademy.credential.net/3b0c8bee-884c-4943-9d4c-eac53d3d927e#acc.dQIHM12b">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/204707891" width="560" alt="OpenAI Academy certificate" />
   </a>
 </p>
 
