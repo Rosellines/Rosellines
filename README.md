@@ -109,13 +109,29 @@
   </a>
 </p>
 
-<h2 align="center">🎓 OpenAI Certificate</h2>
+<h2 align="center">🎓 OpenAI Academy Credentials</h2>
 <p align="center">
   <a href="https://oaiacademy.credential.net/3b0c8bee-884c-4943-9d4c-eac53d3d927e#acc.dQIHM12b">
     <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/204707891" width="560" alt="OpenAI Academy certificate" />
   </a>
-  <br />
-  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204708837" alt="OpenAI Academy badge" />
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/daf412df-2263-48d6-a21b-9967217d7a7c#acc.FLZ3ad9m"><strong>OpenAI Academy Credential 1</strong><br />View verified credential</a>
+    </td>
+    <td align="center">
+      <a href="https://oaiacademy.credential.net/689953dc-1cb0-4696-9ffc-7136921a1667#acc.HplUKJr8"><strong>OpenAI Academy Credential 2</strong><br />View verified credential</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204705883" width="160" alt="OpenAI Academy badge" />
+  <a href="https://oaiacademy.credential.net/3b0c8bee-884c-4943-9d4c-eac53d3d927e#acc.dQIHM12b">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204708837" width="160" alt="OpenAI Academy certificate badge" />
+  </a>
 </p>
 
 <p align="center">
