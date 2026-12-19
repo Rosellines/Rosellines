@@ -114,6 +114,8 @@
   <a href="https://oaiacademy.credential.net/3b0c8bee-884c-4943-9d4c-eac53d3d927e#acc.dQIHM12b">
     <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/certificate/204707891" width="560" alt="OpenAI Academy certificate" />
   </a>
+  <br />
+  <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204708837" alt="OpenAI Academy badge" />
 </p>
 
 <p align="center">
